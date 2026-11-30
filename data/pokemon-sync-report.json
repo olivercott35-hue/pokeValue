@@ -1,18 +1,38 @@
 {
-  "syncedAt": "2026-11-29T13:10:30.837Z",
-  "cardCount": 20476,
+  "syncedAt": "2026-11-30T15:07:24.967Z",
+  "cardCount": 20088,
   "setCount": 223,
-  "failedSetCount": 24,
+  "failedSetCount": 23,
   "failedSets": [
     {
-      "id": "me2",
-      "name": "Phantasmal Flames",
+      "id": "sv10",
+      "name": "Destined Rivals",
       "reason": "API 500"
     },
     {
-      "id": "swsh11tg",
-      "name": "Lost Origin Trainer Gallery",
+      "id": "sv8pt5",
+      "name": "Prismatic Evolutions",
       "reason": "API 502"
+    },
+    {
+      "id": "sv8",
+      "name": "Surging Sparks",
+      "reason": "API 502"
+    },
+    {
+      "id": "sv6",
+      "name": "Twilight Masquerade",
+      "reason": "API 500"
+    },
+    {
+      "id": "sv4",
+      "name": "Paradox Rift",
+      "reason": "API 500"
+    },
+    {
+      "id": "svp",
+      "name": "Scarlet & Violet Black Star Promos",
+      "reason": "API 500"
     },
     {
       "id": "swsh7",
@@ -20,108 +40,83 @@
       "reason": "API 500"
     },
     {
-      "id": "swsh5",
-      "name": "Battle Styles",
+      "id": "mcd17",
+      "name": "McDonald's Collection 2017",
       "reason": "API 500"
     },
     {
-      "id": "swshp",
-      "name": "SWSH Black Star Promos",
+      "id": "sm35",
+      "name": "Shining Legends",
       "reason": "API 500"
     },
     {
-      "id": "sma",
-      "name": "Hidden Fates Shiny Vault",
+      "id": "xy1",
+      "name": "XY",
+      "reason": "API 500"
+    },
+    {
+      "id": "bw4",
+      "name": "Next Destinies",
+      "reason": "API 500"
+    },
+    {
+      "id": "hgss1",
+      "name": "HeartGold & SoulSilver",
       "reason": "API 502"
     },
     {
-      "id": "mcd18",
-      "name": "McDonald's Collection 2018",
+      "id": "dp6",
+      "name": "Legends Awakened",
       "reason": "API 500"
     },
     {
-      "id": "sm4",
-      "name": "Crimson Invasion",
-      "reason": "API 500"
-    },
-    {
-      "id": "xy12",
-      "name": "Evolutions",
-      "reason": "API 500"
-    },
-    {
-      "id": "mcd16",
-      "name": "McDonald's Collection 2016",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw10",
-      "name": "Plasma Blast",
-      "reason": "API 502"
-    },
-    {
-      "id": "bw6",
-      "name": "Dragons Exalted",
-      "reason": "API 502"
-    },
-    {
-      "id": "bw1",
-      "name": "Black & White",
-      "reason": "API 500"
-    },
-    {
-      "id": "bwp",
-      "name": "BW Black Star Promos",
-      "reason": "API 500"
-    },
-    {
-      "id": "hgss4",
-      "name": "HS—Triumphant",
+      "id": "dp2",
+      "name": "Mysterious Treasures",
       "reason": "API 503"
     },
     {
-      "id": "pl3",
-      "name": "Supreme Victors",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex16",
-      "name": "Power Keepers",
-      "reason": "API 500"
-    },
-    {
-      "id": "pop3",
-      "name": "POP Series 3",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex9",
-      "name": "Emerald",
+      "id": "pop5",
+      "name": "POP Series 5",
       "reason": "API 502"
     },
     {
-      "id": "ex8",
-      "name": "Deoxys",
+      "id": "ex12",
+      "name": "Legend Maker",
       "reason": "API 500"
     },
     {
       "id": "tk1b",
       "name": "EX Trainer Kit Latios",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex4",
+      "name": "Team Magma vs Team Aqua",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex1",
+      "name": "Ruby & Sapphire",
+      "reason": "API 500"
+    },
+    {
+      "id": "neo4",
+      "name": "Neo Destiny",
       "reason": "API 502"
     },
     {
-      "id": "ex3",
-      "name": "Dragon",
+      "id": "neo2",
+      "name": "Neo Discovery",
       "reason": "API 500"
     },
     {
-      "id": "ex2",
-      "name": "Sandstorm",
-      "reason": "API 500"
+      "id": "base4",
+      "name": "Base Set 2",
+      "reason": "API 502"
     },
     {
-      "id": "ecard1",
-      "name": "Expedition Base Set",
+      "id": "base2",
+      "name": "Jungle",
       "reason": "API 500"
     }
   ]
