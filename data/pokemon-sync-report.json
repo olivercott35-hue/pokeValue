@@ -1,17 +1,27 @@
 {
-  "syncedAt": "2026-11-30T15:07:24.967Z",
-  "cardCount": 20088,
+  "syncedAt": "2026-12-01T22:30:14.693Z",
+  "cardCount": 18674,
   "setCount": 223,
-  "failedSetCount": 23,
+  "failedSetCount": 38,
   "failedSets": [
     {
-      "id": "sv10",
-      "name": "Destined Rivals",
-      "reason": "API 500"
+      "id": "me55c",
+      "name": "30th Celebration: Classic Collection",
+      "reason": "API 503"
     },
     {
-      "id": "sv8pt5",
-      "name": "Prismatic Evolutions",
+      "id": "me2pt5",
+      "name": "Ascended Heroes",
+      "reason": "API 502"
+    },
+    {
+      "id": "zsv10pt5",
+      "name": "Black Bolt",
+      "reason": "API 502"
+    },
+    {
+      "id": "rsv10pt5",
+      "name": "White Flare",
       "reason": "API 502"
     },
     {
@@ -20,103 +30,168 @@
       "reason": "API 502"
     },
     {
-      "id": "sv6",
-      "name": "Twilight Masquerade",
+      "id": "sv6pt5",
+      "name": "Shrouded Fable",
       "reason": "API 500"
     },
     {
-      "id": "sv4",
-      "name": "Paradox Rift",
-      "reason": "API 500"
-    },
-    {
-      "id": "svp",
-      "name": "Scarlet & Violet Black Star Promos",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh7",
-      "name": "Evolving Skies",
-      "reason": "API 500"
-    },
-    {
-      "id": "mcd17",
-      "name": "McDonald's Collection 2017",
-      "reason": "API 500"
-    },
-    {
-      "id": "sm35",
-      "name": "Shining Legends",
-      "reason": "API 500"
-    },
-    {
-      "id": "xy1",
-      "name": "XY",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw4",
-      "name": "Next Destinies",
-      "reason": "API 500"
-    },
-    {
-      "id": "hgss1",
-      "name": "HeartGold & SoulSilver",
+      "id": "fut20",
+      "name": "Pokémon Futsal Collection",
       "reason": "API 502"
+    },
+    {
+      "id": "swsh3",
+      "name": "Darkness Ablaze",
+      "reason": "API 502"
+    },
+    {
+      "id": "swshp",
+      "name": "SWSH Black Star Promos",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm12",
+      "name": "Cosmic Eclipse",
+      "reason": "API 500"
+    },
+    {
+      "id": "mcd19",
+      "name": "McDonald's Collection 2019",
+      "reason": "API 500"
+    },
+    {
+      "id": "sma",
+      "name": "Hidden Fates Shiny Vault",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm10",
+      "name": "Unbroken Bonds",
+      "reason": "API 502"
+    },
+    {
+      "id": "sm9",
+      "name": "Team Up",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm8",
+      "name": "Lost Thunder",
+      "reason": "API 502"
+    },
+    {
+      "id": "mcd18",
+      "name": "McDonald's Collection 2018",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm1",
+      "name": "Sun & Moon",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy7",
+      "name": "Ancient Origins",
+      "reason": "API 500"
+    },
+    {
+      "id": "dv1",
+      "name": "Dragon Vault",
+      "reason": "API 500"
+    },
+    {
+      "id": "bw5",
+      "name": "Dark Explorers",
+      "reason": "API 500"
+    },
+    {
+      "id": "hgss2",
+      "name": "HS—Unleashed",
+      "reason": "API 500"
+    },
+    {
+      "id": "pop9",
+      "name": "POP Series 9",
+      "reason": "API 503"
+    },
+    {
+      "id": "dp7",
+      "name": "Stormfront",
+      "reason": "API 500"
     },
     {
       "id": "dp6",
       "name": "Legends Awakened",
-      "reason": "API 500"
-    },
-    {
-      "id": "dp2",
-      "name": "Mysterious Treasures",
       "reason": "API 503"
     },
     {
-      "id": "pop5",
-      "name": "POP Series 5",
+      "id": "dp5",
+      "name": "Majestic Dawn",
+      "reason": "API 500"
+    },
+    {
+      "id": "pop7",
+      "name": "POP Series 7",
       "reason": "API 502"
     },
     {
-      "id": "ex12",
-      "name": "Legend Maker",
+      "id": "dp4",
+      "name": "Great Encounters",
       "reason": "API 500"
     },
     {
-      "id": "tk1b",
-      "name": "EX Trainer Kit Latios",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex4",
-      "name": "Team Magma vs Team Aqua",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex1",
-      "name": "Ruby & Sapphire",
-      "reason": "API 500"
-    },
-    {
-      "id": "neo4",
-      "name": "Neo Destiny",
+      "id": "dp3",
+      "name": "Secret Wonders",
       "reason": "API 502"
     },
     {
-      "id": "neo2",
-      "name": "Neo Discovery",
-      "reason": "API 500"
-    },
-    {
-      "id": "base4",
-      "name": "Base Set 2",
+      "id": "dpp",
+      "name": "DP Black Star Promos",
       "reason": "API 502"
     },
     {
-      "id": "base2",
-      "name": "Jungle",
+      "id": "ex15",
+      "name": "Dragon Frontiers",
+      "reason": "API 502"
+    },
+    {
+      "id": "ex11",
+      "name": "Delta Species",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex9",
+      "name": "Emerald",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex7",
+      "name": "Team Rocket Returns",
+      "reason": "API 500"
+    },
+    {
+      "id": "tk1a",
+      "name": "EX Trainer Kit Latias",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex3",
+      "name": "Dragon",
+      "reason": "API 502"
+    },
+    {
+      "id": "np",
+      "name": "Nintendo Black Star Promos",
+      "reason": "API 502"
+    },
+    {
+      "id": "si1",
+      "name": "Southern Islands",
+      "reason": "API 500"
+    },
+    {
+      "id": "base5",
+      "name": "Team Rocket",
       "reason": "API 500"
     }
   ]
