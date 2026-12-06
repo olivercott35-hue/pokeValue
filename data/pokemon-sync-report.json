@@ -1,13 +1,23 @@
 {
-  "syncedAt": "2026-12-05T13:10:47.069Z",
-  "cardCount": 20313,
+  "syncedAt": "2026-12-06T13:07:42.907Z",
+  "cardCount": 20105,
   "setCount": 223,
-  "failedSetCount": 22,
+  "failedSetCount": 23,
   "failedSets": [
     {
-      "id": "zsv10pt5",
-      "name": "Black Bolt",
-      "reason": "API 500"
+      "id": "sv4pt5",
+      "name": "Paldean Fates",
+      "reason": "API 502"
+    },
+    {
+      "id": "sv2",
+      "name": "Paldea Evolved",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh12",
+      "name": "Silver Tempest",
+      "reason": "API 502"
     },
     {
       "id": "swsh11",
@@ -15,59 +25,39 @@
       "reason": "API 500"
     },
     {
-      "id": "swsh10",
-      "name": "Astral Radiance",
-      "reason": "API 502"
-    },
-    {
       "id": "swsh10tg",
       "name": "Astral Radiance Trainer Gallery",
       "reason": "API 500"
     },
     {
-      "id": "swsh6",
-      "name": "Chilling Reign",
+      "id": "swsh2",
+      "name": "Rebel Clash",
       "reason": "API 500"
     },
     {
-      "id": "swsh5",
-      "name": "Battle Styles",
+      "id": "swsh1",
+      "name": "Sword & Shield",
       "reason": "API 502"
     },
     {
-      "id": "swsh3",
-      "name": "Darkness Ablaze",
-      "reason": "API 502"
-    },
-    {
-      "id": "sm11",
-      "name": "Unified Minds",
-      "reason": "API 502"
-    },
-    {
-      "id": "xy2",
-      "name": "Flashfire",
+      "id": "swshp",
+      "name": "SWSH Black Star Promos",
       "reason": "API 500"
     },
     {
-      "id": "xy0",
-      "name": "Kalos Starter Set",
+      "id": "mcd17",
+      "name": "McDonald's Collection 2017",
       "reason": "API 500"
     },
     {
-      "id": "xyp",
-      "name": "XY Black Star Promos",
+      "id": "dv1",
+      "name": "Dragon Vault",
       "reason": "API 500"
     },
     {
-      "id": "bw7",
-      "name": "Boundaries Crossed",
+      "id": "bw3",
+      "name": "Noble Victories",
       "reason": "API 500"
-    },
-    {
-      "id": "mcd12",
-      "name": "McDonald's Collection 2012",
-      "reason": "API 502"
     },
     {
       "id": "bw1",
@@ -75,23 +65,13 @@
       "reason": "API 502"
     },
     {
-      "id": "col1",
-      "name": "Call of Legends",
-      "reason": "API 500"
-    },
-    {
-      "id": "pop8",
-      "name": "POP Series 8",
+      "id": "pl2",
+      "name": "Rising Rivals",
       "reason": "API 500"
     },
     {
       "id": "dp6",
       "name": "Legends Awakened",
-      "reason": "API 502"
-    },
-    {
-      "id": "dp5",
-      "name": "Majestic Dawn",
       "reason": "API 500"
     },
     {
@@ -100,19 +80,44 @@
       "reason": "API 500"
     },
     {
-      "id": "tk1b",
-      "name": "EX Trainer Kit Latios",
-      "reason": "API 502"
-    },
-    {
-      "id": "ecard1",
-      "name": "Expedition Base Set",
-      "reason": "API 502"
-    },
-    {
-      "id": "neo3",
-      "name": "Neo Revelation",
+      "id": "ex16",
+      "name": "Power Keepers",
       "reason": "API 500"
+    },
+    {
+      "id": "ex12",
+      "name": "Legend Maker",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex11",
+      "name": "Delta Species",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex8",
+      "name": "Deoxys",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex5",
+      "name": "Hidden Legends",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex3",
+      "name": "Dragon",
+      "reason": "API 500"
+    },
+    {
+      "id": "bp",
+      "name": "Best of Game",
+      "reason": "API 502"
+    },
+    {
+      "id": "neo1",
+      "name": "Neo Genesis",
+      "reason": "API 502"
     }
   ]
 }
