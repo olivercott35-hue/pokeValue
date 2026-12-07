@@ -1,122 +1,107 @@
 {
-  "syncedAt": "2026-12-06T13:07:42.907Z",
-  "cardCount": 20105,
+  "syncedAt": "2026-12-07T14:47:52.190Z",
+  "cardCount": 20722,
   "setCount": 223,
-  "failedSetCount": 23,
+  "failedSetCount": 20,
   "failedSets": [
     {
-      "id": "sv4pt5",
-      "name": "Paldean Fates",
+      "id": "me5",
+      "name": "Pitch Black",
       "reason": "API 502"
     },
     {
-      "id": "sv2",
-      "name": "Paldea Evolved",
+      "id": "sv10",
+      "name": "Destined Rivals",
+      "reason": "API 500"
+    },
+    {
+      "id": "sv1",
+      "name": "Scarlet & Violet",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh12tg",
+      "name": "Silver Tempest Trainer Gallery",
       "reason": "API 502"
     },
     {
-      "id": "swsh12",
-      "name": "Silver Tempest",
+      "id": "swsh10",
+      "name": "Astral Radiance",
+      "reason": "API 503"
+    },
+    {
+      "id": "swsh4",
+      "name": "Vivid Voltage",
+      "reason": "API 503"
+    },
+    {
+      "id": "sm115",
+      "name": "Hidden Fates",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm11",
+      "name": "Unified Minds",
       "reason": "API 502"
     },
     {
-      "id": "swsh11",
-      "name": "Lost Origin",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh10tg",
-      "name": "Astral Radiance Trainer Gallery",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh2",
-      "name": "Rebel Clash",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh1",
-      "name": "Sword & Shield",
+      "id": "mcd18",
+      "name": "McDonald's Collection 2018",
       "reason": "API 502"
     },
     {
-      "id": "swshp",
-      "name": "SWSH Black Star Promos",
+      "id": "sm4",
+      "name": "Crimson Invasion",
       "reason": "API 500"
     },
     {
-      "id": "mcd17",
-      "name": "McDonald's Collection 2017",
+      "id": "xy12",
+      "name": "Evolutions",
       "reason": "API 500"
     },
     {
-      "id": "dv1",
-      "name": "Dragon Vault",
+      "id": "xy8",
+      "name": "BREAKthrough",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy1",
+      "name": "XY",
       "reason": "API 500"
     },
     {
       "id": "bw3",
       "name": "Noble Victories",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw1",
-      "name": "Black & White",
       "reason": "API 502"
     },
     {
-      "id": "pl2",
-      "name": "Rising Rivals",
+      "id": "hgss4",
+      "name": "HS—Triumphant",
       "reason": "API 500"
     },
     {
-      "id": "dp6",
-      "name": "Legends Awakened",
-      "reason": "API 500"
+      "id": "pop9",
+      "name": "POP Series 9",
+      "reason": "API 502"
     },
     {
-      "id": "dpp",
-      "name": "DP Black Star Promos",
+      "id": "dp5",
+      "name": "Majestic Dawn",
       "reason": "API 500"
     },
     {
       "id": "ex16",
       "name": "Power Keepers",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex12",
-      "name": "Legend Maker",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex11",
-      "name": "Delta Species",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex8",
-      "name": "Deoxys",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex5",
-      "name": "Hidden Legends",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex3",
-      "name": "Dragon",
-      "reason": "API 500"
-    },
-    {
-      "id": "bp",
-      "name": "Best of Game",
       "reason": "API 502"
     },
     {
-      "id": "neo1",
-      "name": "Neo Genesis",
+      "id": "tk2a",
+      "name": "EX Trainer Kit 2 Plusle",
+      "reason": "API 500"
+    },
+    {
+      "id": "tk1a",
+      "name": "EX Trainer Kit Latias",
       "reason": "API 502"
     }
   ]
