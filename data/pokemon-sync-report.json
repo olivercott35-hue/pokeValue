@@ -1,88 +1,83 @@
 {
-  "syncedAt": "2026-12-07T14:47:52.190Z",
-  "cardCount": 20722,
+  "syncedAt": "2026-12-08T15:23:48.352Z",
+  "cardCount": 20412,
   "setCount": 223,
-  "failedSetCount": 20,
+  "failedSetCount": 21,
   "failedSets": [
     {
-      "id": "me5",
-      "name": "Pitch Black",
-      "reason": "API 502"
-    },
-    {
-      "id": "sv10",
-      "name": "Destined Rivals",
+      "id": "me6",
+      "name": "Delta Reign",
       "reason": "API 500"
     },
     {
-      "id": "sv1",
-      "name": "Scarlet & Violet",
+      "id": "me2pt5",
+      "name": "Ascended Heroes",
       "reason": "API 500"
     },
     {
-      "id": "swsh12tg",
-      "name": "Silver Tempest Trainer Gallery",
-      "reason": "API 502"
-    },
-    {
-      "id": "swsh10",
-      "name": "Astral Radiance",
-      "reason": "API 503"
-    },
-    {
-      "id": "swsh4",
-      "name": "Vivid Voltage",
-      "reason": "API 503"
-    },
-    {
-      "id": "sm115",
-      "name": "Hidden Fates",
+      "id": "zsv10pt5",
+      "name": "Black Bolt",
       "reason": "API 500"
     },
     {
-      "id": "sm11",
-      "name": "Unified Minds",
+      "id": "sv7",
+      "name": "Stellar Crown",
       "reason": "API 502"
+    },
+    {
+      "id": "swsh12",
+      "name": "Silver Tempest",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh5",
+      "name": "Battle Styles",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh45",
+      "name": "Shining Fates",
+      "reason": "API 500"
     },
     {
       "id": "mcd18",
       "name": "McDonald's Collection 2018",
+      "reason": "API 500"
+    },
+    {
+      "id": "sm3",
+      "name": "Burning Shadows",
+      "reason": "API 500"
+    },
+    {
+      "id": "smp",
+      "name": "SM Black Star Promos",
       "reason": "API 502"
     },
     {
-      "id": "sm4",
-      "name": "Crimson Invasion",
+      "id": "xy4",
+      "name": "Phantom Forces",
       "reason": "API 500"
     },
     {
-      "id": "xy12",
-      "name": "Evolutions",
+      "id": "bw10",
+      "name": "Plasma Blast",
       "reason": "API 500"
     },
     {
-      "id": "xy8",
-      "name": "BREAKthrough",
+      "id": "bw8",
+      "name": "Plasma Storm",
       "reason": "API 500"
     },
     {
-      "id": "xy1",
-      "name": "XY",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw3",
-      "name": "Noble Victories",
+      "id": "bw5",
+      "name": "Dark Explorers",
       "reason": "API 502"
     },
     {
-      "id": "hgss4",
-      "name": "HS—Triumphant",
+      "id": "hgss2",
+      "name": "HS—Unleashed",
       "reason": "API 500"
-    },
-    {
-      "id": "pop9",
-      "name": "POP Series 9",
-      "reason": "API 502"
     },
     {
       "id": "dp5",
@@ -90,19 +85,29 @@
       "reason": "API 500"
     },
     {
-      "id": "ex16",
-      "name": "Power Keepers",
+      "id": "ex15",
+      "name": "Dragon Frontiers",
       "reason": "API 502"
     },
     {
-      "id": "tk2a",
-      "name": "EX Trainer Kit 2 Plusle",
+      "id": "pop3",
+      "name": "POP Series 3",
+      "reason": "API 502"
+    },
+    {
+      "id": "ex3",
+      "name": "Dragon",
+      "reason": "API 502"
+    },
+    {
+      "id": "bp",
+      "name": "Best of Game",
       "reason": "API 500"
     },
     {
-      "id": "tk1a",
-      "name": "EX Trainer Kit Latias",
-      "reason": "API 502"
+      "id": "base4",
+      "name": "Base Set 2",
+      "reason": "API 500"
     }
   ]
 }
