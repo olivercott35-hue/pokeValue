@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-12T19:27:38.349Z",
-  "cardCount": 19936,
+  "syncedAt": "2026-12-13T19:01:59.839Z",
+  "cardCount": 20866,
   "setCount": 223,
-  "failedSetCount": 22,
+  "failedSetCount": 18,
   "failedSets": [
     {
-      "id": "me5",
-      "name": "Pitch Black",
+      "id": "me4",
+      "name": "Chaos Rising",
       "reason": "API 500"
     },
     {
@@ -15,39 +15,24 @@
       "reason": "API 500"
     },
     {
-      "id": "sv10",
-      "name": "Destined Rivals",
-      "reason": "API 500"
+      "id": "me1",
+      "name": "Mega Evolution",
+      "reason": "API 502"
     },
     {
-      "id": "sv4",
-      "name": "Paradox Rift",
-      "reason": "API 500"
-    },
-    {
-      "id": "sv2",
-      "name": "Paldea Evolved",
-      "reason": "API 500"
-    },
-    {
-      "id": "sve",
-      "name": "Scarlet & Violet Energies",
-      "reason": "API 500"
-    },
-    {
-      "id": "svp",
-      "name": "Scarlet & Violet Black Star Promos",
-      "reason": "API 503"
+      "id": "sv1",
+      "name": "Scarlet & Violet",
+      "reason": "API 502"
     },
     {
       "id": "swsh11tg",
       "name": "Lost Origin Trainer Gallery",
-      "reason": "API 500"
+      "reason": "API 502"
     },
     {
-      "id": "swsh8",
-      "name": "Fusion Strike",
-      "reason": "API 500"
+      "id": "swsh10",
+      "name": "Astral Radiance",
+      "reason": "API 502"
     },
     {
       "id": "sm9",
@@ -55,64 +40,59 @@
       "reason": "API 500"
     },
     {
-      "id": "sm5",
-      "name": "Ultra Prism",
-      "reason": "API 500"
-    },
-    {
-      "id": "sm4",
-      "name": "Crimson Invasion",
+      "id": "sm35",
+      "name": "Shining Legends",
       "reason": "API 502"
     },
     {
-      "id": "sm1",
-      "name": "Sun & Moon",
+      "id": "sm3",
+      "name": "Burning Shadows",
       "reason": "API 500"
     },
     {
-      "id": "dc1",
-      "name": "Double Crisis",
+      "id": "g1",
+      "name": "Generations",
       "reason": "API 500"
     },
     {
-      "id": "xy4",
-      "name": "Phantom Forces",
+      "id": "bw5",
+      "name": "Dark Explorers",
       "reason": "API 502"
     },
     {
-      "id": "bw7",
-      "name": "Boundaries Crossed",
+      "id": "bwp",
+      "name": "BW Black Star Promos",
       "reason": "API 500"
     },
     {
-      "id": "dv1",
-      "name": "Dragon Vault",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw4",
-      "name": "Next Destinies",
-      "reason": "API 500"
-    },
-    {
-      "id": "hgss3",
-      "name": "HS—Undaunted",
-      "reason": "API 500"
-    },
-    {
-      "id": "dp6",
-      "name": "Legends Awakened",
+      "id": "pl4",
+      "name": "Arceus",
       "reason": "API 502"
     },
     {
-      "id": "ex16",
-      "name": "Power Keepers",
-      "reason": "API 502"
+      "id": "pop6",
+      "name": "POP Series 6",
+      "reason": "API 500"
     },
     {
-      "id": "tk2b",
-      "name": "EX Trainer Kit 2 Minun",
+      "id": "pop5",
+      "name": "POP Series 5",
       "reason": "API 500"
+    },
+    {
+      "id": "ex7",
+      "name": "Team Rocket Returns",
+      "reason": "API 500"
+    },
+    {
+      "id": "tk1b",
+      "name": "EX Trainer Kit Latios",
+      "reason": "API 500"
+    },
+    {
+      "id": "neo1",
+      "name": "Neo Genesis",
+      "reason": "API 502"
     }
   ]
 }
