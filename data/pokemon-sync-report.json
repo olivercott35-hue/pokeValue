@@ -1,98 +1,108 @@
 {
-  "syncedAt": "2026-12-13T19:01:59.839Z",
-  "cardCount": 20866,
+  "syncedAt": "2026-12-14T20:25:09.187Z",
+  "cardCount": 20976,
   "setCount": 223,
-  "failedSetCount": 18,
+  "failedSetCount": 20,
   "failedSets": [
+    {
+      "id": "me6",
+      "name": "Delta Reign",
+      "reason": "API 500"
+    },
     {
       "id": "me4",
       "name": "Chaos Rising",
+      "reason": "API 502"
+    },
+    {
+      "id": "me3",
+      "name": "Perfect Order",
+      "reason": "API 502"
+    },
+    {
+      "id": "sv8",
+      "name": "Surging Sparks",
       "reason": "API 500"
     },
     {
-      "id": "me2pt5",
-      "name": "Ascended Heroes",
+      "id": "sv4pt5",
+      "name": "Paldean Fates",
       "reason": "API 500"
     },
     {
-      "id": "me1",
-      "name": "Mega Evolution",
-      "reason": "API 502"
-    },
-    {
-      "id": "sv1",
-      "name": "Scarlet & Violet",
-      "reason": "API 502"
-    },
-    {
-      "id": "swsh11tg",
-      "name": "Lost Origin Trainer Gallery",
-      "reason": "API 502"
-    },
-    {
-      "id": "swsh10",
-      "name": "Astral Radiance",
-      "reason": "API 502"
-    },
-    {
-      "id": "sm9",
-      "name": "Team Up",
+      "id": "sv4",
+      "name": "Paradox Rift",
       "reason": "API 500"
     },
     {
-      "id": "sm35",
-      "name": "Shining Legends",
+      "id": "pgo",
+      "name": "Pokémon GO",
       "reason": "API 502"
     },
     {
-      "id": "sm3",
-      "name": "Burning Shadows",
+      "id": "swsh10tg",
+      "name": "Astral Radiance Trainer Gallery",
+      "reason": "API 500"
+    },
+    {
+      "id": "cel25",
+      "name": "Celebrations",
+      "reason": "API 502"
+    },
+    {
+      "id": "sm115",
+      "name": "Hidden Fates",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy11",
+      "name": "Steam Siege",
       "reason": "API 500"
     },
     {
       "id": "g1",
       "name": "Generations",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw5",
-      "name": "Dark Explorers",
       "reason": "API 502"
     },
     {
-      "id": "bwp",
-      "name": "BW Black Star Promos",
+      "id": "dv1",
+      "name": "Dragon Vault",
       "reason": "API 500"
     },
     {
-      "id": "pl4",
-      "name": "Arceus",
+      "id": "hgss3",
+      "name": "HS—Undaunted",
+      "reason": "API 500"
+    },
+    {
+      "id": "dp5",
+      "name": "Majestic Dawn",
       "reason": "API 502"
     },
     {
-      "id": "pop6",
-      "name": "POP Series 6",
-      "reason": "API 500"
-    },
-    {
-      "id": "pop5",
-      "name": "POP Series 5",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex7",
-      "name": "Team Rocket Returns",
-      "reason": "API 500"
-    },
-    {
-      "id": "tk1b",
-      "name": "EX Trainer Kit Latios",
-      "reason": "API 500"
-    },
-    {
-      "id": "neo1",
-      "name": "Neo Genesis",
+      "id": "pop1",
+      "name": "POP Series 1",
       "reason": "API 502"
+    },
+    {
+      "id": "ex1",
+      "name": "Ruby & Sapphire",
+      "reason": "API 500"
+    },
+    {
+      "id": "neo4",
+      "name": "Neo Destiny",
+      "reason": "API 502"
+    },
+    {
+      "id": "base3",
+      "name": "Fossil",
+      "reason": "API 500"
+    },
+    {
+      "id": "basep",
+      "name": "Wizards Black Star Promos",
+      "reason": "API 500"
     }
   ]
 }
