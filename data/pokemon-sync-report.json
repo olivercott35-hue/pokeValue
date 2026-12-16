@@ -1,43 +1,58 @@
 {
-  "syncedAt": "2026-12-16T00:26:41.853Z",
-  "cardCount": 18585,
+  "syncedAt": "2026-12-16T15:27:01.389Z",
+  "cardCount": 19374,
   "setCount": 223,
-  "failedSetCount": 35,
+  "failedSetCount": 27,
   "failedSets": [
     {
-      "id": "me3",
-      "name": "Perfect Order",
+      "id": "me55",
+      "name": "30th Celebration",
       "reason": "API 502"
     },
     {
-      "id": "sv8",
-      "name": "Surging Sparks",
+      "id": "me3",
+      "name": "Perfect Order",
       "reason": "API 500"
     },
     {
-      "id": "svp",
-      "name": "Scarlet & Violet Black Star Promos",
+      "id": "sv7",
+      "name": "Stellar Crown",
+      "reason": "API 502"
+    },
+    {
+      "id": "sv6pt5",
+      "name": "Shrouded Fable",
       "reason": "API 500"
     },
     {
-      "id": "swsh12",
-      "name": "Silver Tempest",
+      "id": "sv4pt5",
+      "name": "Paldean Fates",
+      "reason": "API 500"
+    },
+    {
+      "id": "sv1",
+      "name": "Scarlet & Violet",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh12pt5gg",
+      "name": "Crown Zenith Galarian Gallery",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh12tg",
+      "name": "Silver Tempest Trainer Gallery",
       "reason": "API 500"
     },
     {
       "id": "swsh11",
       "name": "Lost Origin",
-      "reason": "API 503"
-    },
-    {
-      "id": "pgo",
-      "name": "Pokémon GO",
       "reason": "API 502"
     },
     {
-      "id": "swsh10",
-      "name": "Astral Radiance",
-      "reason": "API 503"
+      "id": "mcd22",
+      "name": "McDonald's Collection 2022",
+      "reason": "API 500"
     },
     {
       "id": "swsh8",
@@ -45,139 +60,84 @@
       "reason": "API 500"
     },
     {
-      "id": "fut20",
-      "name": "Pokémon Futsal Collection",
-      "reason": "API 502"
-    },
-    {
-      "id": "swshp",
-      "name": "SWSH Black Star Promos",
-      "reason": "API 500"
-    },
-    {
-      "id": "sm12",
-      "name": "Cosmic Eclipse",
-      "reason": "API 404"
-    },
-    {
       "id": "mcd19",
       "name": "McDonald's Collection 2019",
       "reason": "API 503"
     },
     {
-      "id": "det1",
-      "name": "Detective Pikachu",
-      "reason": "API 502"
+      "id": "sm11",
+      "name": "Unified Minds",
+      "reason": "API 503"
     },
     {
-      "id": "sm8",
-      "name": "Lost Thunder",
-      "reason": "API 500"
-    },
-    {
-      "id": "sm5",
-      "name": "Ultra Prism",
-      "reason": "API 502"
-    },
-    {
-      "id": "sm4",
-      "name": "Crimson Invasion",
-      "reason": "API 502"
-    },
-    {
-      "id": "sm35",
-      "name": "Shining Legends",
+      "id": "sm6",
+      "name": "Forbidden Light",
       "reason": "API 500"
     },
     {
       "id": "smp",
       "name": "SM Black Star Promos",
-      "reason": "API 500"
-    },
-    {
-      "id": "xy9",
-      "name": "BREAKpoint",
       "reason": "API 502"
     },
     {
-      "id": "mcd15",
-      "name": "McDonald's Collection 2015",
-      "reason": "API 500"
-    },
-    {
-      "id": "xy4",
-      "name": "Phantom Forces",
-      "reason": "API 503"
-    },
-    {
-      "id": "bw10",
-      "name": "Plasma Blast",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw1",
-      "name": "Black & White",
-      "reason": "API 500"
-    },
-    {
-      "id": "hsp",
-      "name": "HGSS Black Star Promos",
+      "id": "xy8",
+      "name": "BREAKthrough",
       "reason": "API 502"
+    },
+    {
+      "id": "xy7",
+      "name": "Ancient Origins",
+      "reason": "API 500"
     },
     {
       "id": "pl4",
       "name": "Arceus",
-      "reason": "API 502"
-    },
-    {
-      "id": "pop9",
-      "name": "POP Series 9",
       "reason": "API 500"
     },
     {
-      "id": "dp6",
-      "name": "Legends Awakened",
+      "id": "pl1",
+      "name": "Platinum",
+      "reason": "API 502"
+    },
+    {
+      "id": "pop5",
+      "name": "POP Series 5",
       "reason": "API 500"
     },
     {
-      "id": "ex13",
-      "name": "Holon Phantoms",
+      "id": "ex11",
+      "name": "Delta Species",
       "reason": "API 500"
     },
     {
-      "id": "ex12",
-      "name": "Legend Maker",
+      "id": "ex7",
+      "name": "Team Rocket Returns",
       "reason": "API 502"
     },
     {
-      "id": "ex10",
-      "name": "Unseen Forces",
+      "id": "ecard3",
+      "name": "Skyridge",
+      "reason": "API 502"
+    },
+    {
+      "id": "ecard2",
+      "name": "Aquapolis",
+      "reason": "API 502"
+    },
+    {
+      "id": "base6",
+      "name": "Legendary Collection",
+      "reason": "API 503"
+    },
+    {
+      "id": "base5",
+      "name": "Team Rocket",
       "reason": "API 500"
     },
     {
-      "id": "ex5",
-      "name": "Hidden Legends",
+      "id": "base1",
+      "name": "Base",
       "reason": "API 502"
-    },
-    {
-      "id": "ex1",
-      "name": "Ruby & Sapphire",
-      "reason": "API 502"
-    },
-    {
-      "id": "bp",
-      "name": "Best of Game",
-      "reason": "API 502"
-    },
-    {
-      "id": "neo3",
-      "name": "Neo Revelation",
-      "reason": "API 502"
-    },
-    {
-      "id": "basep",
-      "name": "Wizards Black Star Promos",
-      "reason": "API 500"
     }
   ]
 }
