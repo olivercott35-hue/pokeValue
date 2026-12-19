@@ -1,43 +1,28 @@
 {
-  "syncedAt": "2026-12-18T10:36:23.369Z",
-  "cardCount": 19097,
+  "syncedAt": "2026-12-19T10:12:41.124Z",
+  "cardCount": 19064,
   "setCount": 223,
-  "failedSetCount": 34,
+  "failedSetCount": 32,
   "failedSets": [
     {
-      "id": "me6",
-      "name": "Delta Reign",
-      "reason": "API 502"
-    },
-    {
-      "id": "me55c",
-      "name": "30th Celebration: Classic Collection",
+      "id": "me55",
+      "name": "30th Celebration",
       "reason": "API 500"
     },
     {
-      "id": "me5",
-      "name": "Pitch Black",
-      "reason": "API 502"
-    },
-    {
-      "id": "zsv10pt5",
-      "name": "Black Bolt",
-      "reason": "API 502"
+      "id": "me2pt5",
+      "name": "Ascended Heroes",
+      "reason": "API 500"
     },
     {
       "id": "sv9",
       "name": "Journey Together",
-      "reason": "API 502"
-    },
-    {
-      "id": "sv8",
-      "name": "Surging Sparks",
       "reason": "API 500"
     },
     {
-      "id": "sv3pt5",
-      "name": "151",
-      "reason": "API 502"
+      "id": "sv8pt5",
+      "name": "Prismatic Evolutions",
+      "reason": "API 500"
     },
     {
       "id": "swsh12pt5gg",
@@ -45,8 +30,13 @@
       "reason": "API 500"
     },
     {
-      "id": "swsh8",
-      "name": "Fusion Strike",
+      "id": "swsh9",
+      "name": "Brilliant Stars",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh9tg",
+      "name": "Brilliant Stars Trainer Gallery",
       "reason": "API 500"
     },
     {
@@ -55,49 +45,49 @@
       "reason": "API 500"
     },
     {
-      "id": "swsh4",
-      "name": "Vivid Voltage",
+      "id": "swsh45",
+      "name": "Shining Fates",
       "reason": "API 500"
     },
     {
-      "id": "sm115",
-      "name": "Hidden Fates",
+      "id": "swsh35",
+      "name": "Champion's Path",
       "reason": "API 500"
     },
     {
-      "id": "sm75",
-      "name": "Dragon Majesty",
+      "id": "swsh3",
+      "name": "Darkness Ablaze",
       "reason": "API 500"
     },
     {
-      "id": "sm4",
-      "name": "Crimson Invasion",
+      "id": "swshp",
+      "name": "SWSH Black Star Promos",
       "reason": "API 500"
     },
     {
-      "id": "xy12",
-      "name": "Evolutions",
+      "id": "sm11",
+      "name": "Unified Minds",
       "reason": "API 500"
     },
     {
-      "id": "xy10",
-      "name": "Fates Collide",
+      "id": "det1",
+      "name": "Detective Pikachu",
       "reason": "API 500"
     },
     {
-      "id": "xy5",
-      "name": "Primal Clash",
-      "reason": "API 500"
-    },
-    {
-      "id": "mcd14",
-      "name": "McDonald's Collection 2014",
-      "reason": "API 500"
-    },
-    {
-      "id": "xy1",
-      "name": "XY",
+      "id": "sm9",
+      "name": "Team Up",
       "reason": "API 502"
+    },
+    {
+      "id": "xy4",
+      "name": "Phantom Forces",
+      "reason": "API 500"
+    },
+    {
+      "id": "bw9",
+      "name": "Plasma Freeze",
+      "reason": "API 503"
     },
     {
       "id": "bw8",
@@ -105,34 +95,19 @@
       "reason": "API 503"
     },
     {
-      "id": "bw6",
-      "name": "Dragons Exalted",
+      "id": "bw2",
+      "name": "Emerging Powers",
       "reason": "API 500"
     },
     {
-      "id": "bw5",
-      "name": "Dark Explorers",
+      "id": "hgss3",
+      "name": "HS—Undaunted",
       "reason": "API 502"
     },
     {
-      "id": "bw1",
-      "name": "Black & White",
-      "reason": "API 502"
-    },
-    {
-      "id": "hgss1",
-      "name": "HeartGold & SoulSilver",
-      "reason": "API 502"
-    },
-    {
-      "id": "pl2",
-      "name": "Rising Rivals",
+      "id": "pl3",
+      "name": "Supreme Victors",
       "reason": "API 500"
-    },
-    {
-      "id": "pop9",
-      "name": "POP Series 9",
-      "reason": "API 502"
     },
     {
       "id": "dp3",
@@ -140,24 +115,14 @@
       "reason": "API 502"
     },
     {
-      "id": "ex14",
-      "name": "Crystal Guardians",
-      "reason": "API 502"
-    },
-    {
-      "id": "pop3",
-      "name": "POP Series 3",
-      "reason": "API 502"
-    },
-    {
-      "id": "tk2b",
-      "name": "EX Trainer Kit 2 Minun",
+      "id": "dp2",
+      "name": "Mysterious Treasures",
       "reason": "API 500"
     },
     {
-      "id": "ex12",
-      "name": "Legend Maker",
-      "reason": "API 500"
+      "id": "pop5",
+      "name": "POP Series 5",
+      "reason": "API 502"
     },
     {
       "id": "ex9",
@@ -165,13 +130,38 @@
       "reason": "API 500"
     },
     {
-      "id": "ex7",
-      "name": "Team Rocket Returns",
+      "id": "ex8",
+      "name": "Deoxys",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex5",
+      "name": "Hidden Legends",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex4",
+      "name": "Team Magma vs Team Aqua",
       "reason": "API 500"
     },
     {
       "id": "ecard2",
       "name": "Aquapolis",
+      "reason": "API 502"
+    },
+    {
+      "id": "neo4",
+      "name": "Neo Destiny",
+      "reason": "API 502"
+    },
+    {
+      "id": "si1",
+      "name": "Southern Islands",
+      "reason": "API 500"
+    },
+    {
+      "id": "neo2",
+      "name": "Neo Discovery",
       "reason": "API 500"
     }
   ]
