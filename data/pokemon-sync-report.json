@@ -1,13 +1,18 @@
 {
-  "syncedAt": "2026-12-19T10:12:41.124Z",
-  "cardCount": 19064,
+  "syncedAt": "2026-12-20T10:15:21.898Z",
+  "cardCount": 19956,
   "setCount": 223,
-  "failedSetCount": 32,
+  "failedSetCount": 25,
   "failedSets": [
     {
-      "id": "me55",
-      "name": "30th Celebration",
+      "id": "me5",
+      "name": "Pitch Black",
       "reason": "API 500"
+    },
+    {
+      "id": "me3",
+      "name": "Perfect Order",
+      "reason": "API 502"
     },
     {
       "id": "me2pt5",
@@ -15,154 +20,114 @@
       "reason": "API 500"
     },
     {
-      "id": "sv9",
-      "name": "Journey Together",
+      "id": "sv7",
+      "name": "Stellar Crown",
       "reason": "API 500"
     },
     {
-      "id": "sv8pt5",
-      "name": "Prismatic Evolutions",
+      "id": "sv4",
+      "name": "Paradox Rift",
       "reason": "API 500"
     },
     {
-      "id": "swsh12pt5gg",
-      "name": "Crown Zenith Galarian Gallery",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh9",
-      "name": "Brilliant Stars",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh9tg",
-      "name": "Brilliant Stars Trainer Gallery",
-      "reason": "API 500"
-    },
-    {
-      "id": "cel25c",
-      "name": "Celebrations: Classic Collection",
-      "reason": "API 500"
-    },
-    {
-      "id": "swsh45",
-      "name": "Shining Fates",
+      "id": "swsh10",
+      "name": "Astral Radiance",
       "reason": "API 500"
     },
     {
       "id": "swsh35",
       "name": "Champion's Path",
-      "reason": "API 500"
+      "reason": "API 503"
     },
     {
-      "id": "swsh3",
-      "name": "Darkness Ablaze",
-      "reason": "API 500"
-    },
-    {
-      "id": "swshp",
-      "name": "SWSH Black Star Promos",
+      "id": "sm115",
+      "name": "Hidden Fates",
       "reason": "API 500"
     },
     {
       "id": "sm11",
       "name": "Unified Minds",
-      "reason": "API 500"
-    },
-    {
-      "id": "det1",
-      "name": "Detective Pikachu",
-      "reason": "API 500"
-    },
-    {
-      "id": "sm9",
-      "name": "Team Up",
-      "reason": "API 502"
-    },
-    {
-      "id": "xy4",
-      "name": "Phantom Forces",
-      "reason": "API 500"
-    },
-    {
-      "id": "bw9",
-      "name": "Plasma Freeze",
       "reason": "API 503"
     },
     {
-      "id": "bw8",
-      "name": "Plasma Storm",
-      "reason": "API 503"
+      "id": "sm8",
+      "name": "Lost Thunder",
+      "reason": "API 404"
     },
     {
-      "id": "bw2",
-      "name": "Emerging Powers",
+      "id": "mcd18",
+      "name": "McDonald's Collection 2018",
       "reason": "API 500"
     },
     {
-      "id": "hgss3",
-      "name": "HS—Undaunted",
+      "id": "mcd17",
+      "name": "McDonald's Collection 2017",
+      "reason": "API 500"
+    },
+    {
+      "id": "smp",
+      "name": "SM Black Star Promos",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy11",
+      "name": "Steam Siege",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy10",
+      "name": "Fates Collide",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy3",
+      "name": "Furious Fists",
       "reason": "API 502"
     },
     {
-      "id": "pl3",
-      "name": "Supreme Victors",
+      "id": "bw6",
+      "name": "Dragons Exalted",
       "reason": "API 500"
     },
     {
-      "id": "dp3",
-      "name": "Secret Wonders",
+      "id": "mcd12",
+      "name": "McDonald's Collection 2012",
+      "reason": "API 500"
+    },
+    {
+      "id": "ru1",
+      "name": "Pokémon Rumble",
+      "reason": "API 500"
+    },
+    {
+      "id": "pop8",
+      "name": "POP Series 8",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex16",
+      "name": "Power Keepers",
       "reason": "API 502"
     },
     {
-      "id": "dp2",
-      "name": "Mysterious Treasures",
-      "reason": "API 500"
-    },
-    {
-      "id": "pop5",
-      "name": "POP Series 5",
+      "id": "ex14",
+      "name": "Crystal Guardians",
       "reason": "API 502"
     },
     {
-      "id": "ex9",
-      "name": "Emerald",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex8",
-      "name": "Deoxys",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex5",
-      "name": "Hidden Legends",
-      "reason": "API 500"
-    },
-    {
-      "id": "ex4",
-      "name": "Team Magma vs Team Aqua",
-      "reason": "API 500"
-    },
-    {
-      "id": "ecard2",
-      "name": "Aquapolis",
+      "id": "ecard1",
+      "name": "Expedition Base Set",
       "reason": "API 502"
     },
     {
-      "id": "neo4",
-      "name": "Neo Destiny",
+      "id": "basep",
+      "name": "Wizards Black Star Promos",
       "reason": "API 502"
     },
     {
-      "id": "si1",
-      "name": "Southern Islands",
-      "reason": "API 500"
-    },
-    {
-      "id": "neo2",
-      "name": "Neo Discovery",
-      "reason": "API 500"
+      "id": "base1",
+      "name": "Base",
+      "reason": "API 502"
     }
   ]
 }
