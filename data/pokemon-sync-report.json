@@ -1,63 +1,118 @@
 {
-  "syncedAt": "2026-12-21T11:44:02.118Z",
-  "cardCount": 20759,
+  "syncedAt": "2026-12-22T11:22:04.680Z",
+  "cardCount": 19285,
   "setCount": 223,
-  "failedSetCount": 19,
+  "failedSetCount": 30,
   "failedSets": [
     {
-      "id": "me2pt5",
-      "name": "Ascended Heroes",
+      "id": "me55c",
+      "name": "30th Celebration: Classic Collection",
       "reason": "API 500"
     },
     {
       "id": "sv10",
       "name": "Destined Rivals",
-      "reason": "API 502"
+      "reason": "API 500"
+    },
+    {
+      "id": "sv6",
+      "name": "Twilight Masquerade",
+      "reason": "API 500"
     },
     {
       "id": "sv1",
       "name": "Scarlet & Violet",
-      "reason": "API 500"
-    },
-    {
-      "id": "sve",
-      "name": "Scarlet & Violet Energies",
       "reason": "API 502"
     },
     {
-      "id": "swsh12",
-      "name": "Silver Tempest",
+      "id": "swsh12tg",
+      "name": "Silver Tempest Trainer Gallery",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh7",
+      "name": "Evolving Skies",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh45sv",
+      "name": "Shining Fates Shiny Vault",
       "reason": "API 500"
     },
     {
-      "id": "swsh11tg",
-      "name": "Lost Origin Trainer Gallery",
+      "id": "swsh3",
+      "name": "Darkness Ablaze",
+      "reason": "API 502"
+    },
+    {
+      "id": "swsh1",
+      "name": "Sword & Shield",
       "reason": "API 500"
     },
     {
-      "id": "swsh9tg",
-      "name": "Brilliant Stars Trainer Gallery",
+      "id": "swshp",
+      "name": "SWSH Black Star Promos",
       "reason": "API 500"
     },
     {
-      "id": "swsh35",
-      "name": "Champion's Path",
-      "reason": "API 500"
+      "id": "sm12",
+      "name": "Cosmic Eclipse",
+      "reason": "API 502"
+    },
+    {
+      "id": "sm75",
+      "name": "Dragon Majesty",
+      "reason": "API 503"
     },
     {
       "id": "sm5",
       "name": "Ultra Prism",
+      "reason": "API 502"
+    },
+    {
+      "id": "sm4",
+      "name": "Crimson Invasion",
+      "reason": "API 502"
+    },
+    {
+      "id": "sm3",
+      "name": "Burning Shadows",
       "reason": "API 500"
     },
     {
-      "id": "smp",
-      "name": "SM Black Star Promos",
+      "id": "sm2",
+      "name": "Guardians Rising",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy12",
+      "name": "Evolutions",
+      "reason": "API 500"
+    },
+    {
+      "id": "xy11",
+      "name": "Steam Siege",
       "reason": "API 502"
     },
     {
-      "id": "dc1",
-      "name": "Double Crisis",
+      "id": "mcd15",
+      "name": "McDonald's Collection 2015",
       "reason": "API 502"
+    },
+    {
+      "id": "xy7",
+      "name": "Ancient Origins",
+      "reason": "API 502"
+    },
+    {
+      "id": "xy0",
+      "name": "Kalos Starter Set",
+      "reason": "API 503"
+    },
+    {
+      "id": "mcd11",
+      "name": "McDonald's Collection 2011",
+      "reason": "API 500"
     },
     {
       "id": "col1",
@@ -65,38 +120,38 @@
       "reason": "API 500"
     },
     {
-      "id": "hgss4",
-      "name": "HS—Triumphant",
+      "id": "pl2",
+      "name": "Rising Rivals",
       "reason": "API 500"
     },
     {
-      "id": "hgss1",
-      "name": "HeartGold & SoulSilver",
-      "reason": "API 503"
-    },
-    {
-      "id": "hsp",
-      "name": "HGSS Black Star Promos",
-      "reason": "API 503"
-    },
-    {
-      "id": "pl4",
-      "name": "Arceus",
-      "reason": "API 502"
-    },
-    {
-      "id": "pl3",
-      "name": "Supreme Victors",
-      "reason": "API 503"
+      "id": "dp7",
+      "name": "Stormfront",
+      "reason": "API 500"
     },
     {
       "id": "pop8",
       "name": "POP Series 8",
-      "reason": "API 502"
+      "reason": "API 500"
     },
     {
-      "id": "ex8",
-      "name": "Deoxys",
+      "id": "pop4",
+      "name": "POP Series 4",
+      "reason": "API 500"
+    },
+    {
+      "id": "ex12",
+      "name": "Legend Maker",
+      "reason": "API 500"
+    },
+    {
+      "id": "bp",
+      "name": "Best of Game",
+      "reason": "API 500"
+    },
+    {
+      "id": "base6",
+      "name": "Legendary Collection",
       "reason": "API 500"
     }
   ]
