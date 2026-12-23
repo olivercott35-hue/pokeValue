@@ -1,13 +1,28 @@
 {
-  "syncedAt": "2026-12-22T11:22:04.680Z",
-  "cardCount": 19285,
+  "syncedAt": "2026-12-23T11:28:41.471Z",
+  "cardCount": 19045,
   "setCount": 223,
-  "failedSetCount": 30,
+  "failedSetCount": 34,
   "failedSets": [
     {
-      "id": "me55c",
-      "name": "30th Celebration: Classic Collection",
+      "id": "me6",
+      "name": "Delta Reign",
+      "reason": "API 502"
+    },
+    {
+      "id": "me4",
+      "name": "Chaos Rising",
+      "reason": "API 502"
+    },
+    {
+      "id": "me2pt5",
+      "name": "Ascended Heroes",
       "reason": "API 500"
+    },
+    {
+      "id": "rsv10pt5",
+      "name": "White Flare",
+      "reason": "API 502"
     },
     {
       "id": "sv10",
@@ -20,33 +35,33 @@
       "reason": "API 500"
     },
     {
-      "id": "sv1",
-      "name": "Scarlet & Violet",
-      "reason": "API 502"
+      "id": "sv3",
+      "name": "Obsidian Flames",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh12pt5gg",
+      "name": "Crown Zenith Galarian Gallery",
+      "reason": "API 500"
     },
     {
       "id": "swsh12tg",
       "name": "Silver Tempest Trainer Gallery",
-      "reason": "API 502"
-    },
-    {
-      "id": "swsh7",
-      "name": "Evolving Skies",
-      "reason": "API 502"
-    },
-    {
-      "id": "swsh45sv",
-      "name": "Shining Fates Shiny Vault",
       "reason": "API 500"
     },
     {
-      "id": "swsh3",
-      "name": "Darkness Ablaze",
-      "reason": "API 502"
+      "id": "swsh9",
+      "name": "Brilliant Stars",
+      "reason": "API 500"
     },
     {
-      "id": "swsh1",
-      "name": "Sword & Shield",
+      "id": "swsh6",
+      "name": "Chilling Reign",
+      "reason": "API 500"
+    },
+    {
+      "id": "swsh45",
+      "name": "Shining Fates",
       "reason": "API 500"
     },
     {
@@ -55,63 +70,43 @@
       "reason": "API 500"
     },
     {
-      "id": "sm12",
-      "name": "Cosmic Eclipse",
+      "id": "sma",
+      "name": "Hidden Fates Shiny Vault",
       "reason": "API 502"
+    },
+    {
+      "id": "sm10",
+      "name": "Unbroken Bonds",
+      "reason": "API 500"
     },
     {
       "id": "sm75",
       "name": "Dragon Majesty",
-      "reason": "API 503"
-    },
-    {
-      "id": "sm5",
-      "name": "Ultra Prism",
       "reason": "API 502"
     },
     {
       "id": "sm4",
       "name": "Crimson Invasion",
-      "reason": "API 502"
-    },
-    {
-      "id": "sm3",
-      "name": "Burning Shadows",
       "reason": "API 500"
     },
     {
-      "id": "sm2",
-      "name": "Guardians Rising",
+      "id": "xy3",
+      "name": "Furious Fists",
       "reason": "API 500"
     },
     {
-      "id": "xy12",
-      "name": "Evolutions",
+      "id": "mcd14",
+      "name": "McDonald's Collection 2014",
+      "reason": "API 502"
+    },
+    {
+      "id": "xy2",
+      "name": "Flashfire",
       "reason": "API 500"
     },
     {
-      "id": "xy11",
-      "name": "Steam Siege",
-      "reason": "API 502"
-    },
-    {
-      "id": "mcd15",
-      "name": "McDonald's Collection 2015",
-      "reason": "API 502"
-    },
-    {
-      "id": "xy7",
-      "name": "Ancient Origins",
-      "reason": "API 502"
-    },
-    {
-      "id": "xy0",
-      "name": "Kalos Starter Set",
-      "reason": "API 503"
-    },
-    {
-      "id": "mcd11",
-      "name": "McDonald's Collection 2011",
+      "id": "bw5",
+      "name": "Dark Explorers",
       "reason": "API 500"
     },
     {
@@ -120,18 +115,28 @@
       "reason": "API 500"
     },
     {
-      "id": "pl2",
-      "name": "Rising Rivals",
+      "id": "hsp",
+      "name": "HGSS Black Star Promos",
       "reason": "API 500"
     },
     {
-      "id": "dp7",
-      "name": "Stormfront",
+      "id": "pl3",
+      "name": "Supreme Victors",
       "reason": "API 500"
     },
     {
-      "id": "pop8",
-      "name": "POP Series 8",
+      "id": "pl1",
+      "name": "Platinum",
+      "reason": "API 500"
+    },
+    {
+      "id": "pop6",
+      "name": "POP Series 6",
+      "reason": "API 500"
+    },
+    {
+      "id": "dp2",
+      "name": "Mysterious Treasures",
       "reason": "API 500"
     },
     {
@@ -140,18 +145,33 @@
       "reason": "API 500"
     },
     {
-      "id": "ex12",
-      "name": "Legend Maker",
+      "id": "tk2a",
+      "name": "EX Trainer Kit 2 Plusle",
       "reason": "API 500"
     },
     {
-      "id": "bp",
-      "name": "Best of Game",
+      "id": "ex11",
+      "name": "Delta Species",
       "reason": "API 500"
     },
     {
-      "id": "base6",
-      "name": "Legendary Collection",
+      "id": "pop2",
+      "name": "POP Series 2",
+      "reason": "API 500"
+    },
+    {
+      "id": "pop1",
+      "name": "POP Series 1",
+      "reason": "API 502"
+    },
+    {
+      "id": "base5",
+      "name": "Team Rocket",
+      "reason": "API 500"
+    },
+    {
+      "id": "base3",
+      "name": "Fossil",
       "reason": "API 500"
     }
   ]
